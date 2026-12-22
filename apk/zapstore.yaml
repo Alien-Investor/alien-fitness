@@ -1,5 +1,6 @@
 # Zapstore-Listing — Alien Fitness (persönlicher Workout-Tracker, Android-Wrapper)
-# Veröffentlichen:  set -a; source .env; set +a;  zsp publish zapstore.yaml
+# Veröffentlichen: DU startest `! bash publish-zapstore.sh`. Signing über Amber/NIP-46-Bunker, kein nsec im Klartext.
+# Prüfen ohne Veröffentlichen (zsp 2.x): `zsp check zapstore.yaml` (liegt eine .env im Ordner, fragt es Amber nach dem Konto).
 repository: https://github.com/Alien-Investor/alien-fitness
 # APK von der eigenen Download-Seite (seit 01.10.2026 ab v2.8.0, Muster Alien Notes; GitHub ist nur Spiegel). Die Seite schreibt make-release.sh mit genau einem Link auf die aktuelle APK.
 release_source:
@@ -54,6 +55,7 @@ tags:
   - health
   - tools
 
+license: MIT
 website: https://alien-investor.org/apps.html
 icon: ./assets/icon-only.png
 images:
